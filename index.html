@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>NEXT LEVEL — Online World</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#070d18;color:#f4f8ff;font:15px system-ui;overflow:hidden}
+#hud{position:fixed;z-index:2;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;pointer-events:none}
+.pill{background:#081322d9;border:1px solid #36516b;padding:9px 12px;border-radius:12px;font-weight:700}
+#hint{position:fixed;z-index:2;bottom:18px;left:50%;transform:translateX(-50%);background:#081322dd;border:1px solid #36516b;padding:9px 13px;border-radius:12px;white-space:nowrap;font-size:12px}
+#pad{position:fixed;z-index:3;bottom:24px;left:18px;display:grid;grid-template-columns:48px 48px 48px;grid-template-rows:48px 48px;gap:5px}
+button{border:1px solid #4c7896;border-radius:12px;background:#102b40dd;color:white;font-size:20px;font-weight:800;touch-action:none}
+#up{grid-column:2}#left{grid-column:1;grid-row:2}#down{grid-column:2;grid-row:2}#right{grid-column:3;grid-row:2}
+#brand{position:fixed;z-index:2;top:66px;left:14px;font-size:11px;letter-spacing:3px;color:#8deaff;font-weight:900}
+canvas{display:block}
+</style>
+</head>
+<body>
+<div id="hud"><div class="pill">NEXT <span style="color:#77eaff">LEVEL</span></div><div class="pill">ONLINE: <span id="count">1</span></div></div>
+<div id="brand">NEON CITY · SHARED WORLD</div>
+<div id="hint">WASD / ARROWS or touch controls · Move around together</div>
+<div id="pad"><button id="up">▲</button><button id="left">◀</button><button id="down">▼</button><button id="right">▶</button></div>
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="/game.js"></script>
+</body></html>
